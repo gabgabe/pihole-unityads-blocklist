@@ -12,3 +12,16 @@ geocdn.unityads.unity3d.com
 publisher-config.unityads.unity3d.com
 publisher-event.unityads.unity3d.com
 thind.unityads.unity3d.com
+
+# AppLovin Ads
+applovin.com
+a.applovin.com
+d.applovin.com
+ms.applovin.com
+rt.applovin.com
+prod-bid.applovin.com
+applvn.com
+a.applvn.com
+d.applvn.com
+ms.applvn.com
+rt.applvn.com
