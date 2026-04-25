@@ -1,0 +1,14 @@
+# Unity Ads blocklist for Pi-hole
+unityads.unity3d.com
+config.unityads.unity3d.com
+auction.unityads.unity3d.com
+webview.unityads.unity3d.com
+ads.unity3d.com
+adserver.unityads.unity3d.com
+adsx.unityads.unity3d.com
+cdn.unityads.unity3d.com
+configv2.unityads.unity3d.com
+geocdn.unityads.unity3d.com
+publisher-config.unityads.unity3d.com
+publisher-event.unityads.unity3d.com
+thind.unityads.unity3d.com
